@@ -281,7 +281,7 @@
     } catch (err) {
       renderError(
         "Can't reach the server",
-        `Couldn't connect to ${API_BASE}. Make sure the backend is running (uvicorn main:app --port 2200 --reload) and reachable from this page.`
+        "Couldn't connect to the API. It may be waking up, so wait about a minute and try again."
       );
     } finally {
       setSubmitting(false);
